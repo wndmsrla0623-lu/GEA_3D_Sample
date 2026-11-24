@@ -442,6 +442,7 @@ GameObject:
   - component: {fileID: 1538833070}
   - component: {fileID: 1538833072}
   - component: {fileID: 1538833071}
+  - component: {fileID: 1538833073}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -552,6 +553,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 87dd2076049f6aa43984431784ff0f03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lesson10
+--- !u!114 &1538833073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538833065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f593158c567cc642abc2d106dc31e3b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleLog
+  damager: 3f420f0090d003003f420f0020a10700
+  criticalLine: 300000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

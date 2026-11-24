@@ -11,10 +11,24 @@ public class BattleLog : MonoBehaviour
 
     void ShowBattleLog()
     {
+        int totalDamage = 0;
+        List<int> criticals = new List<int>();
+
         foreach (int i in damager)
         {
-            if (i > criticalLine) continue;
+            totalDamage += i;
+
+            if (i < criticalLine) continue;
             
+            criticals.Add(i);
+        }
+
+        Debug.Log("총 데미지 " + totalDamage);
+        Debug.Log("치명타" + criticals.Count + "회");
+
+        foreach (int damage in criticals)
+        {
+            Debug.Log("치명타" +  damage);
         }
     }
 }
