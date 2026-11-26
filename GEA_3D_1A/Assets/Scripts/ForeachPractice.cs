@@ -10,7 +10,7 @@ public class ForeachPractice : MonoBehaviour
     {
         int aliveCount = 0;
         int hpSum = 0;
-        foreach (int hp in monsterHps) ;
+        foreach (int hp in monsterHps);
         {
             if (hpSum > 0)
             {
